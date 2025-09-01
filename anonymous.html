@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Anonymous — Social Combo</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body data-page="anon">
+  <nav class="nav">
+    <div class="logo"><span class="pill">Anon</span> Social Combo</div>
+    <div class="links">
+      <a href="events.html">Events</a>
+      <a class="active" href="anonymous.html">Anonymous</a>
+      <a href="index.html">Home</a>
+    </div>
+  </nav>
+  <div class="container layout">
+    <aside class="sidebar">
+      <strong>Compose</strong>
+      <div class="label">Share anonymously</div>
+      <textarea id="post-body" class="textarea" rows="5" placeholder="What's on your mind? (no personal info, be kind)"></textarea>
+      <div class="row" style="justify-content:flex-end;gap:8px;margin-top:8px">
+        <button class="btn post-btn primary">Post</button>
+      </div>
+      <div class="sep"></div>
+      <div class="label">Tags</div>
+      <div class="row" style="flex-wrap:wrap;gap:8px">
+        <span class="chip tag">Confession</span><span class="chip tag">Study</span><span class="chip tag">Food</span><span class="chip tag">Sports</span>
+      </div>
+    </aside>
+    <main id="feed" class="grid cards">
+      <div class="card">
+        <div class="body">
+          <div class="row" style="justify-content:space-between">
+            <div class="row" style="gap:10px">
+              <span class="avatar lg" style="background:hsl(210 70% 55%)">A</span>
+              <div><strong>@aquafox</strong><div style="color:#9fb3c8;font-size:12px">2h · anonymous</div></div>
+            </div>
+            <button class="btn small invite-btn">Invite to chat</button>
+          </div>
+          <p style="margin:.5rem 0 0">Anyone up for badminton this weekend? I can book 2 courts near BTS Ari.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="body">
+          <div class="row" style="justify-content:space-between">
+            <div class="row" style="gap:10px">
+              <span class="avatar lg" style="background:hsl(340 70% 55%)">C</span>
+              <div><strong>@crimsonowl</strong><div style="color:#9fb3c8;font-size:12px">5h · anonymous</div></div>
+            </div>
+            <button class="btn small invite-btn">Invite to chat</button>
+          </div>
+          <p style="margin:.5rem 0 0">Best hotpot set for students near Siam? Budget 250‑300 per person.</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Chat Drawer -->
+  <aside class="drawer">
+    <div class="chat-head">
+      <div class="row" style="gap:10px"><strong class="chat-title">Anon thread chat</strong></div>
+      <button class="btn small ghost chat-close">✕</button>
+    </div>
+    <div class="chat-messages"></div>
+    <div class="chat-input">
+      <input class="input send-input" placeholder="Message…"/>
+      <button class="btn send-btn">Send</button>
+    </div>
+  </aside>
+
+  <div class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Events — Social Combo</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body data-page="events">
+  <nav class="nav">
+    <div class="logo"><span class="pill">Events</span> Social Combo</div>
+    <div class="links">
+      <a class="active" href="events.html">Events</a>
+      <a href="anonymous.html">Anonymous</a>
+      <a href="index.html">Home</a>
+    </div>
+  </nav>
+  <div class="container layout">
+    <aside class="sidebar">
+      <div class="row" style="justify-content:space-between">
+        <strong>Filters</strong><span class="kbd">/</span>
+      </div>
+      <div class="label">Search</div>
+      <input id="q" class="input" placeholder="Find hotpot, volleyball…"/>
+      <div class="label">When</div>
+      <select class="select"><option>Any time</option><option>Today</option><option>Tomorrow</option><option>This week</option></select>
+      <div class="label">Tags</div>
+      <div class="row" style="flex-wrap:wrap;gap:8px">
+        <span class="chip tag">Food</span><span class="chip tag">Sports</span><span class="chip tag">Games</span><span class="chip tag">Study</span>
+      </div>
+      <div class="sep"></div>
+      <button class="btn full create-event">+ Create event</button>
+    </aside>
+    <main>
+      <div class="grid cards">
+        <div class="card">
+          <div class="media">🏐</div>
+          <div class="body">
+            <div class="row" style="justify-content:space-between">
+              <h3 style="margin:0">Pickup Volleyball tonight</h3>
+              <span class="tag">Sports</span>
+            </div>
+            <p style="color:#9fb3c8;margin:.25rem 0">Today 19:00 • Stadium A • 6/12 joined</p>
+            <div class="spread">
+              <div class="row"><span class="badge">Open</span></div>
+              <button class="btn small join-btn">Join</button>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="media">🍲</div>
+          <div class="body">
+            <div class="row" style="justify-content:space-between">
+              <h3 style="margin:0">Hotpot @ Siam</h3>
+              <span class="tag">Food</span>
+            </div>
+            <p style="color:#9fb3c8;margin:.25rem 0">Tomorrow 18:30 • Siam Center • 3/5 joined</p>
+            <div class="spread">
+              <div class="row"><span class="badge">Few seats</span></div>
+              <button class="btn small join-btn">Join</button>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="media">🎲</div>
+          <div class="body">
+            <div class="row" style="justify-content:space-between">
+              <h3 style="margin:0">Board Games Café</h3>
+              <span class="tag">Games</span>
+            </div>
+            <p style="color:#9fb3c8;margin:.25rem 0">Sat 15:00 • Ari • 8/10 joined</p>
+            <div class="spread">
+              <div class="row"><span class="badge">Open</span></div>
+              <button class="btn small join-btn">Join</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Create Event Modal -->
+  <div class="modal" id="event-modal">
+    <div class="modal-card">
+      <div class="spread"><strong>Create event</strong><button class="btn small ghost modal-close">✕</button></div>
+      <div class="label">Title</div><input id="ev-title" class="input" placeholder="e.g., Karaoke Night"/>
+      <div class="label">Time</div><input id="ev-time" class="input" placeholder="e.g., Fri 19:30"/>
+      <div class="label">Location</div><input id="ev-loc" class="input" placeholder="e.g., Siam Square"/>
+      <div class="label">Tag</div>
+      <select id="ev-tag" class="select"><option>Food</option><option>Sports</option><option>Games</option><option>Study</option></select>
+      <div class="sep"></div>
+      <div class="row" style="justify-content:flex-end;gap:8px">
+        <button class="btn ghost modal-close">Cancel</button>
+        <button class="btn primary event-save">Publish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chat Drawer -->
+  <aside class="drawer">
+    <div class="chat-head">
+      <div class="row" style="gap:10px"><strong class="chat-title">Group Chat</strong></div>
+      <button class="btn small ghost chat-close">✕</button>
+    </div>
+    <div class="chat-messages"></div>
+    <div class="chat-input">
+      <input class="input send-input" placeholder="Message…"/>
+      <button class="btn send-btn">Send</button>
+    </div>
+  </aside>
+
+  <div class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
